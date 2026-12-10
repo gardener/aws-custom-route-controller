@@ -48,6 +48,7 @@
       matchPackageNames: [
         '/^actions/checkout$/',
         '/^actions/setup-go$/',
+        '^gardener/cc-utils$',
       ],
     },
     {
