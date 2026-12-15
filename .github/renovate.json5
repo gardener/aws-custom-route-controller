@@ -53,7 +53,7 @@
     },
     {
       matchFileNames: [
-        'chart/**',
+        'charts/**',
         'cmd/**',
         'pkg/**',
         'test/**',
